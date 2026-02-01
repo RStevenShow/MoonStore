@@ -53,7 +53,7 @@ export default function LoginPage() {
         <div className="text-center mb-10">
           <div className="relative w-24 h-24 mx-auto mb-4">
             <Image
-              src="/icon1.png"
+              src="/Icon1.png"
               alt="MoonStore Logo"
               fill
               className="object-contain"

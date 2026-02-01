@@ -59,7 +59,7 @@ export function QrModal({ isOpen, onClose, product }: any) {
             <QRCodeSVG
               ref={qrRef}
               // Asegúrate de usar product.id sin recortes
-              value={`http://localhost:3000/product/${product.id}`}
+              value={`https://moon-store-phi.vercel.app/product/${product.id}`}
               size={200}
               level={"H"}
               includeMargin={true}
