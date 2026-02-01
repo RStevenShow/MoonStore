@@ -123,7 +123,7 @@ export default function AdminDashboard() {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10">
           <div className="w-full md:w-auto">
             <h2 className="text-3xl font-black text-zinc-900 italic uppercase leading-none">Inventario</h2>
-            <p className="text-zinc-500 font-medium mt-1">Gestión de stock MoonStore Pro</p>
+            <p className="text-zinc-500 font-medium mt-1">Gestión de MoonStore</p>
           </div>
           
           <div className="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
